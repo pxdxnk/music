@@ -1,80 +1,79 @@
 <!DOCTYPE html>
-<html>
-
+<html lang="en">
     <head>
         <meta charset="UTF-8">
-        <style>  table, th, td {border: 0px solid grey;} </style>
-        <style> table {width: 800px;}</style>
-        <style> td, audio {height: 80px} </style>
-        <style> audio {width: 600px} </style>
-        <style> .num {color: grey} </style>
-        <style> .aud {width: 600px} </style>
-        <style> table, p, b, a {font-size: 30px} </style>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>mp3 player</title>
+        <link rel="stylesheet" href="./index.css">
+        <link rel="stylesheet" href="./slider.css">
+        <script src="./index.js" defer></script>
     </head>
-
-<!--   THIS IS THE TOP OF THE SITE   -->
-
     <body>
 
+        <div class="container">
+
         <center>
-            <p>✧✧✧✧✧✧✧✧✧✧✧✧✧✧✧</p>
-            <p>Podunk</p>
-            <p>Welcome to our website.</p>
+            ⟡⟡⟡⟡⟡⟡⟡⟡⟡⟡⟡⟡⟡⟡⟡
+        </center>
+
+        <table>
+            <tr>
+                <th class ="trackInfo">
+                    Welcome to our website
+                </th>
+                <th class = "albumArt">
+                    audio things 
+                </th>
+
+            </tr>
+        </table>
+
+        <p>Demo EP 1: Headphone Apothecary</p>
+
+        <audio trackTitle="Easy" preload="auto" class="audioTrack" id="1" src="./01_Easy_DEMO.mp3"></audio>
+        <audio trackTitle="Liar" preload="auto" class="audioTrack" id="2" src="./02_Liar_DEMO.mp3"></audio>
+        <audio trackTitle="Sellout" preload="auto" class="audioTrack" id="3" src="./03_Sellout_DEMO.mp3"></audio>
+        <audio trackTitle="Truth" preload="auto" class="audioTrack" id="4" src="./04_Truth_DEMO.mp3"></audio>
+        <h1 style="margin-bottom:-10px" id="currentTrackTitle"></h1>
+
+
+
+
+        <p id="byline">by Podunk</p>
+        <div id="myRangeContainer"></div>
+        <input type="range" min="1" max="100" value="0" step="1" class="slider" id="myRange">
+        <p id="audioTimeDisplay">0:00/0:00</p>
+        <table class="controlTable">
+            <tr class="controlContainer">
+                <td><button class="controlButton" id="seekBack">⏮</button></td>
+                <td><button id ="playButton">▶</button></td>
+                <td><button class="controlButton" id="seekForward">⏭</button></td>
+            </tr>
+        </table>
+
+        
+        <button class="playButton" id="audioButtonId1" onclick="playCA(1)">1: Easy </button>
+        <button class="playButton" id="audioButtonId2" onclick="playCA(2)">2: Liar </button>
+        <button class="playButton" id="audioButtonId3" onclick="playCA(3)">3: Sellout </button>
+        <button class="playButton" id="audioButtonId4" onclick="playCA(4)">4: Truth </button>
+
+        </div>
+
+        <span class="contact">
+            <p>Contact</p>
+        <br><p>:|:</p>
             <a href="mailto:pxdxnk@proton.me">pxdxnk@proton.me</a>
-            <br>
-            <br>
-            <br>
-        </center>
-
-<!--   THIS IS THE BEGINNING OF THE EP   -->
-
-        <center>
-            <p>Demo EP 1</p> <br>
-            <b>―――――――――――――――</b>
-            <br>
-            <b>Headphone Apothecary</b>
-            <br>
-            <b>―――――――――――――――</b>
-        </center>
-
-<!--   HERE IS THE EP TABLE, HOPE IT WORKS   -->
+        </span>
+  
+        </div>
 
 
 
-<!-- TRACK LIST AND PLAYERS -->
+            
+            
 
-        <center>
-            <table>
-                <tr>
-                    <td class="num">1.</td>
-                    <td><b>Truth</b></td>
-                    <td class="aud"><audio  controls preload="auto"> <source src="https://pxdxnk.github.io/music/truth.mp3" type="audio/mpeg"></audio></td>
-                </tr>
-                <tr>
-                    <td class="num">2.</td>
-                    <td><b>Liar</b></td>
-                    <td class="aud"><audio  controls> <source src="https://pxdxnk.github.io/music/liar.mp3" type="audio/mpeg"></audio></td>
-                </tr>
-                <tr>
-                    <td class="num">3.</td>
-                    <td><b>Easy</b></td>
-                    <td class="aud"><audio  controls> <source src="https://pxdxnk.github.io/music/easy.mp3" type="audio/mpeg"></audio></td>
-                </tr>
-                <tr>
-                    <td class="num">4.</td>
-                    <td><b>Sellout</b></td>
-                    <td class="aud"><audio  controls> <source src="https://pxdxnk.github.io/music/sellout.mp3" type="audio/mpeg"></audio></td>
-                </tr>
-            </table>
-        </center>
 
-<!-- FUN LITTLE GUY DOWN HERE FLYING BY -->
-
-       <!--  <marquee direction="right" behavior="alternate">
-            ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ଘ(੭*ˊᵕˋ)੭* ̀ˋ ɪɴᴛᴇʀɴᴇᴛ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
-        </marquee> -->
-
-<!-- END IT HERE -->
+        <div id="div"></div>
 
     </body>
 </html>
