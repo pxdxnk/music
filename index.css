@@ -59,6 +59,8 @@ button {
   font-weight: bold;
   border-color: black;
   text-color: black;
+  padding-bottom: 5px;
+  padding-top: 5px;
 }
 
 /* end play button toggle styling */
