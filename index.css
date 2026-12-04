@@ -5,7 +5,7 @@
     justify-content: center;
     align-items: center;
     width: 100%;
-    align-self: center;
+    max-width: 360px;
 }
 
 .trackInfo {
