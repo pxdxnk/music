@@ -40,8 +40,6 @@ button {
   width: 300px;
   padding-bottom: 5px;
   padding-top: 5px;
-  border-bottom-width: 1px;
-  border-top-width: 1px;
   border-color: black;
   text-color: black;
 }
@@ -53,8 +51,6 @@ button {
   align-self: left;
   width: 300px;
   font-weight: bold;
-  padding-bottom: 5px;
-  padding-top: 5px;
   border-bottom-width: 1px;
   border-top-width: 1px;
   border-color: black;
