@@ -1,3 +1,6 @@
+html > * {
+    font-family: "Times New Roman", serif;
+}
 
 .container {
     display: flex;
@@ -51,8 +54,6 @@ button {
   align-self: left;
   width: 300px;
   font-weight: bold;
-  border-bottom-width: 1px;
-  border-top-width: 1px;
   border-color: black;
   text-color: black;
 }
