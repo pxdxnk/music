@@ -9,6 +9,7 @@ const audioElements = document.getElementsByClassName("audioTrack");
     var currentAudioId = 1;
     var currentAudioElement = document.getElementById(currentAudioId);
     var currentTT = currentAudioElement.getAttribute("trackTitle");
+    var audioDuration = "1:40";
 
 
     console.log(currentTT)
