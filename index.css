@@ -27,6 +27,7 @@ button {
     background: white;
     cursor: pointer;
     color: black;
+    font-family: "Times New Roman", serif;
 }
 
 #playButton {
