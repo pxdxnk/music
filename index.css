@@ -1,0 +1,106 @@
+
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    align-self: center;
+}
+
+.trackInfo {
+    width: 70%;
+}
+
+
+.albumArt {
+    width: 30%;
+}
+
+
+
+button {
+    border-width: 0px;
+    background: white;
+    cursor: pointer;
+}
+
+#playButton {
+  font-size: 60px !important;
+}
+
+
+/* start play button toggle styling */
+
+.playButton {
+  font-size: 18px;
+  text-align: left;
+  align-self: left;
+  width: 300px;
+  padding-bottom: 20px;
+  padding-top: 20px;
+  border-bottom-width: 1px;
+  border-top-width: 1px;
+  border-color: black;
+}
+
+
+.playButton_on {
+  font-size: 18px;
+  text-align: left;
+  align-self: left;
+  width: 300px;
+  font-weight: bold;
+  padding-bottom: 20px;
+    padding-bottom: 20px;
+  padding-top: 20px;
+  border-bottom-width: 1px;
+  border-top-width: 1px;
+  border-color: black;
+}
+
+/* end play button toggle styling */
+
+.controlButton {
+  text-align: center;
+  font-size: 40px;
+
+}
+
+.controlContainer > td {
+  width: 20px;
+  align-items: center;
+  align-content: center;
+  text-align: center;
+
+}
+
+.controlTable {
+  width: 200px;
+  padding-bottom: 50px;
+}
+
+
+.listTracks {
+  display: none;
+}
+
+.contact a {
+  text-align: center;
+
+}
+
+.contact > * {
+  text-align: center;
+  font-size: 18px;
+}
+
+.contact {
+  align-items: center;
+}
+
+.contact {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
