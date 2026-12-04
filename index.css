@@ -48,6 +48,7 @@ button {
   padding-top: 5px;
   border-color: black;
   text-color: black;
+  height: 20px;
 }
 
 
@@ -61,6 +62,7 @@ button {
   text-color: black;
   padding-bottom: 5px;
   padding-top: 5px;
+  height: 20px;
 }
 
 /* end play button toggle styling */
