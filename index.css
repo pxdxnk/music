@@ -73,6 +73,10 @@ button {
 
 }
 
+tbody {
+    width: 200px;
+}
+
 .controlContainer > td {
   width: 20px;
   align-items: center;
