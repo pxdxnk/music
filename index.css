@@ -23,6 +23,7 @@ button {
     border-width: 0px;
     background: white;
     cursor: pointer;
+    text-color: black;
 }
 
 #playButton {
@@ -37,8 +38,8 @@ button {
   text-align: left;
   align-self: left;
   width: 300px;
-  padding-bottom: 20px;
-  padding-top: 20px;
+  padding-bottom: 5px;
+  padding-top: 5px;
   border-bottom-width: 1px;
   border-top-width: 1px;
   border-color: black;
@@ -52,9 +53,8 @@ button {
   align-self: left;
   width: 300px;
   font-weight: bold;
-  padding-bottom: 20px;
-    padding-bottom: 20px;
-  padding-top: 20px;
+  padding-bottom: 5px;
+  padding-top: 5px;
   border-bottom-width: 1px;
   border-top-width: 1px;
   border-color: black;
