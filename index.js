@@ -1,5 +1,5 @@
 
-//const butSym = [  "▶&#xFE0E;","❚❚"]; ▶&#xFE0E;&#xFE0E;
+//const butSym = [  "▷▷;","❚❚"]; ▸▷;&#xFE0E;
 
 //Initial Declarations
 
@@ -246,7 +246,7 @@ function playToggle() {
 
     } else if (playState == 2) {
         playState = 1;
-        playButtonElement.innerHTML = "▶&#xFE0E;";
+        playButtonElement.innerHTML = "▷;";
         pauseCA()
     }
     console.log(playState)
@@ -261,7 +261,7 @@ function playToggle2() {
 
     } else if (playState == 2) {
         playState = 1;
-        playButtonElement.innerHTML = "▶&#xFE0E;";
+        playButtonElement.innerHTML = "▷;";
     }
 
 
