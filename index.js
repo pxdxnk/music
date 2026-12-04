@@ -98,7 +98,6 @@ function updatePlay(item) {
 
 
 function audioTimeD() {
-
     var currentAudioElement = document.getElementById(currentAudioId);
 
     var audioTime =  formatTime(currentAudioElement.currentTime);
