@@ -1,5 +1,7 @@
-html > * {
+
+input[type=button] {
     font-family: "Times New Roman", serif;
+
 }
 
 .container {
