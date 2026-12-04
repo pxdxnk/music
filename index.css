@@ -52,7 +52,7 @@ button {
   padding-top: 5px;
   border-color: black;
   text-color: black;
-  height: 50px;
+  height: 30px;
 }
 
 
@@ -90,9 +90,9 @@ tbody {
 }
 
 .controlTable {
-  width: 200px;
+  width: 210px;
   padding-bottom: 50px;
-  height: 150px;
+  height: 200px;
 }
 
 
