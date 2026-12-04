@@ -6,7 +6,6 @@
     align-items: center;
     width: 100%;
     align-self: center;
-    width: 100%;
 }
 
 .trackInfo {
@@ -24,7 +23,7 @@ button {
     border-width: 0px;
     background: white;
     cursor: pointer;
-    text-color: black;
+    color: black;
 }
 
 #playButton {
