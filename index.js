@@ -1,5 +1,5 @@
 
-//const butSym = [  "▷▷","⏸⏸"]; ▸▷&#xFE0E;
+//const butSym = [  "▷▷","▐▐▐▐"]; ▸▷&#xFE0E;
 
 //Initial Declarations
 
@@ -68,7 +68,7 @@ function playCA(audioId) {
     updateCAI(audioId)
 
     playState = 2;
-    playButtonElement.innerHTML = "⏸"; 
+    playButtonElement.innerHTML = "▐▐"; 
     returnAllIntervals()
 
 }
@@ -178,7 +178,7 @@ function updateValue(e) {
     var rangeElement = document.getElementById("myRange");
     if (playState == 1) {
         console.log("working")
-        playButtonElement.innerHTML = "⏸"; 
+        playButtonElement.innerHTML = "▐▐"; 
         playState = 2;
         playCA(currentAudioId)
 
@@ -241,7 +241,7 @@ function playToggle() {
     
     if (playState == 1) {
         console.log("working")
-        playButtonElement.innerHTML = "⏸"; 
+        playButtonElement.innerHTML = "▐▐"; 
         playCA(currentAudioId)
 
     } else if (playState == 2) {
@@ -257,7 +257,7 @@ function playToggle() {
 function playToggle2() {
     if (playState == 1) {
         playState = 2;
-        playButtonElement.innerHTML = "⏸"; 
+        playButtonElement.innerHTML = "▐▐"; 
 
     } else if (playState == 2) {
         playState = 1;
